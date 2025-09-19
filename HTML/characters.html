@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Characters — Quindecim</title>
+  <meta name="description" content="Characters — Quindecim fan hub." />
+  <link rel="icon" href="assets/fav.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;700&family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="Quindecim logo" /></a>
+      <button id="mobile-toggle" aria-label="Menu" class="mobile-btn"><span></span><span></span><span></span></button>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="characters.html" class="nav-link active">Characters</a>
+        <a href="episodes.html" class="nav-link">Episodes</a>
+        <a href="#" class="nav-link">Gallery</a>
+        <a href="index.html" class="nav-link cta">Enter Quindecim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="sub-hero small-hero">
+      <canvas id="particles"></canvas>
+      <div class="hero-bg" style="background-image:url('assets/hero.jpg')"></div>
+      <div class="smoke"></div>
+      <div class="hero-content">
+        <h1 class="title">Characters</h1>
+        <p class="subtitle">Faces of judgement, memory and silence.</p>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="container">
+        <h2 class="section-heading">All Characters</h2>
+        <p class="small">Tap any card to reveal a short profile.</p>
+
+        <div class="character-grid">
+          <!-- repeatable card -->
+          <article class="char-card" data-name="Decim" data-role="Arbiter" data-bio="A composed arbiter who judges souls calmly.">
+            <div class="char-thumb" style="background-image:url('assets/char-1.jpg')"></div>
+            <div class="char-info">
+              <h3>Decim</h3>
+              <p class="muted">Arbiter</p>
+            </div>
+          </article>
+
+          <article class="char-card" data-name="Chiyuki" data-role="Human" data-bio="A quiet human whose memories ripple through judgement.">
+            <div class="char-thumb" style="background-image:url('assets/char-2.jpg')"></div>
+            <div class="char-info">
+              <h3>Chiyuki</h3>
+              <p class="muted">Human</p>
+            </div>
+          </article>
+
+          <article class="char-card" data-name="Quindecim" data-role="Bar" data-bio="The bar between life and death — witness and stage.">
+            <div class="char-thumb" style="background-image:url('assets/char-3.jpg')"></div>
+            <div class="char-info">
+              <h3>Quindecim</h3>
+              <p class="muted">Location</p>
+            </div>
+          </article>
+
+          <article class="char-card" data-name="Oshiro" data-role="Bartender" data-bio="Keeper of spirits and secrets.">
+            <div class="char-thumb" style="background-image:url('assets/char-4.jpg')"></div>
+            <div class="char-info">
+              <h3>Oshiro</h3>
+              <p class="muted">Bartender</p>
+            </div>
+          </article>
+
+          <article class="char-card" data-name="Nona" data-role="Observer" data-bio="A sharp observer connected to higher judgement.">
+            <div class="char-thumb" style="background-image:url('assets/char-5.jpg')"></div>
+            <div class="char-info">
+              <h3>Nona</h3>
+              <p class="muted">Observer</p>
+            </div>
+          </article>
+
+          <article class="char-card" data-name="Clavis" data-role="Archivist" data-bio="Keeper of records and the subtle clang of fate.">
+            <div class="char-thumb" style="background-image:url('assets/char-6.jpg')"></div>
+            <div class="char-info">
+              <h3>Clavis</h3>
+              <p class="muted">Archivist</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modal for character detail -->
+    <div id="char-modal" class="modal" aria-hidden="true">
+      <div class="modal-panel">
+        <button class="modal-close" aria-label="Close">✕</button>
+        <div class="modal-grid">
+          <div class="modal-image" id="modal-img"></div>
+          <div class="modal-body">
+            <h3 id="modal-name">Name</h3>
+            <p id="modal-role" class="muted">Role</p>
+            <p id="modal-bio">Bio text here.</p>
+            <div class="modal-actions">
+              <a class="btn" href="#">More on timeline</a>
+              <a class="link" href="episodes.html">Related episodes →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-backdrop"></div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="foot-brand">
+          <img src="assets/logo.png" alt="Quindecim logo" />
+          <p class="muted">Fan-made aesthetic tribute.</p>
+        </div>
+        <nav class="foot-nav">
+          <a href="index.html">Home</a>
+          <a href="characters.html">Characters</a>
+          <a href="episodes.html">Episodes</a>
+        </nav>
+        <p class="copyright muted">© <span id="year"></span> Quindecim Fan Hub</p>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    // character modal logic (tiny, self-contained)
+    (function(){
+      const modal = document.getElementById('char-modal');
+      const modalImg = document.getElementById('modal-img');
+      const modalName = document.getElementById('modal-name');
+      const modalRole = document.getElementById('modal-role');
+      const modalBio = document.getElementById('modal-bio');
+      const closeBtn = modal.querySelector('.modal-close');
+      document.querySelectorAll('.char-card').forEach(card => {
+        card.addEventListener('click', () => {
+          const name = card.dataset.name;
+          const role = card.dataset.role;
+          const bio = card.dataset.bio;
+          const bg = card.querySelector('.char-thumb').style.backgroundImage;
+          modalImg.style.backgroundImage = bg;
+          modalName.textContent = name;
+          modalRole.textContent = role;
+          modalBio.textContent = bio;
+          modal.classList.add('open');
+          modal.setAttribute('aria-hidden','false');
+        });
+      });
+      closeBtn.addEventListener('click', closeModal);
+      modal.querySelector('.modal-backdrop').addEventListener('click', closeModal);
+      function closeModal(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
+      document.addEventListener('keydown', (e)=> { if(e.key==='Escape') closeModal(); });
+    })();
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>

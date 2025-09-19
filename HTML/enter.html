@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Enter Quindecim</title>
+
+  <!-- Gothic font -->
+  <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(ellipse at center, #0a0014 0%, #000 100%);
+      overflow: hidden;
+      font-family: 'UnifrakturCook', cursive;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* Ghostly Particles */
+    .particle {
+      position: absolute;
+      width: 4px;
+      height: 4px;
+      background: rgba(180, 0, 255, 0.7);
+      border-radius: 50%;
+      box-shadow: 0 0 12px rgba(180, 0, 255, 0.8);
+      animation: float linear infinite;
+    }
+
+    @keyframes float {
+      from { transform: translateY(100vh) scale(0.5); opacity: 0.8; }
+      to { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+
+    /* Fullscreen Bar */
+    .bar {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: pointer;
+      filter: brightness(0.4) contrast(1.2);
+      transition: filter 1s ease;
+      z-index: 1;
+    }
+
+    .bar:hover {
+      filter: brightness(0.7) contrast(1.4);
+    }
+
+    /* Scary Message */
+    .message {
+      position: absolute;
+      bottom: 20%;
+      text-align: center;
+      font-size: 3rem;
+      color: #fff;
+      letter-spacing: 3px;
+      opacity: 0;
+      transform: scale(0.9);
+      text-shadow: 0 0 15px rgba(180,0,255,0.9), 0 0 30px rgba(0,0,0,0.9);
+      animation: none;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    .message.show {
+      opacity: 1;
+      transform: scale(1);
+      animation: glitch 1.2s infinite;
+    }
+
+    @keyframes glitch {
+      0% { text-shadow: 2px 2px #b000ff, -2px -2px #000; }
+      20% { text-shadow: -2px 2px #4400ff, 2px -2px #000; }
+      40% { text-shadow: 2px -2px #ff00aa, -2px 2px #000; }
+      60% { text-shadow: -2px -2px #aa00ff, 2px 2px #000; }
+      80% { text-shadow: 2px 2px #b000ff, -2px -2px #000; }
+      100% { text-shadow: -2px 2px #4400ff, 2px -2px #000; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Bar Image -->
+  <img src="assets/bar.jpg" alt="Quindecim Bar" class="bar" id="bar">
+
+  <!-- Mystery Message -->
+  <div class="message" id="message">Are you ready for your judgement?</div>
+
+  <script>
+    // Floating ghost particles
+    for (let i = 0; i < 60; i++) {
+      let p = document.createElement("div");
+      p.classList.add("particle");
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.animationDuration = (8 + Math.random() * 12) + "s";
+      p.style.animationDelay = Math.random() * 5 + "s";
+      document.body.appendChild(p);
+    }
+
+    const bar = document.getElementById("bar");
+    const message = document.getElementById("message");
+
+    let clickedOnce = false;
+
+    bar.addEventListener("click", () => {
+      if (!clickedOnce) {
+        // First click → reveal scary message
+        message.classList.add("show");
+        clickedOnce = true;
+      } else {
+        // Second click → redirect to YouTube
+        window.location.href = "https://www.youtube.com/watch?v=YBcjwA-dX18&t=2s"; 
+      }
+    });
+  </script>
+</body>
+</html>

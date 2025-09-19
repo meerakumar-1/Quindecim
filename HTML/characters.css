@@ -1,0 +1,62 @@
+/* Character Section */
+.characters {
+  padding: 60px 20px;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.characters h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  font-family: 'Outfit', sans-serif;
+  color: #333;
+}
+
+/* Grid Layout */
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Individual Card */
+.character-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Character Image */
+.character-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+}
+
+/* Text Section */
+.character-info {
+  padding: 20px;
+}
+
+.character-info h3 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+  font-family: 'Outfit', sans-serif;
+  color: #222;
+}
+
+.character-info p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}

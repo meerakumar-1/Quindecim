@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quindecim — Death Parade Fan Hub</title>
+  <meta name="description" content="Quindecim: a dark, mysterious fan site inspired by Death Parade." />
+  <link rel="icon" href="assets/fav.ico" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@300;400;700&family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <style>html { scroll-behavior: smooth; }</style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="logo" href="#home">
+        <img src="assets/logo.png" alt="Quindecim logo" />
+      </a>
+
+      <button id="mobile-toggle" aria-label="Menu" class="mobile-btn">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#players" class="nav-link">Characters</a>
+        <a href="#episodes" class="nav-link">Episodes</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="enter.html" class="nav-link cta">Enter Quindecim</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <canvas id="particles"></canvas>
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="smoke"></div>
+
+      <div class="hero-content">
+        <h1 class="title glitch" data-text="QUINDECIM">QUINDECIM</h1>
+        <p class="subtitle">Where judgement lingers — witness the games between fate and memory.</p>
+        <div class="hero-cta">
+          <a href="#players" class="btn">Enter the Bar</a>
+        </div>
+        <div class="meta">
+          <span>Curated by: Meera</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="players" class="cards-section">
+      <div class="container">
+        <h2 class="section-heading">The Players</h2>
+        <p class="small">Glimpses of those who sit and those who judge.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-1.jpg')"></div>
+            <div class="card-body">
+              <h3>Decim</h3>
+              <p class="muted">Arbiter. Reserved. Calculating the fate of souls.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-2.jpg')"></div>
+            <div class="card-body">
+              <h3>Chiyuki</h3>
+              <p class="muted">A memory that echoes — the human side of judgement.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-3.jpg')"></div>
+            <div class="card-body">
+              <h3>Ginti</h3>
+              <p class="muted">A fiery arbiter, secretly fascinated by human emotions.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-4.jpg')"></div>
+            <div class="card-body">
+              <h3>Nona</h3>
+              <p class="muted">Mischief hiding behind an innocent smile.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-5.jpg')"></div>
+            <div class="card-body">
+              <h3>Clavis</h3>
+              <p class="muted">Stern and mysterious assistant to Nona, precise and loyal in his duties.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-6.jpg')"></div>
+            <div class="card-body">
+              <h3>Takashi</h3>
+              <p class="muted">A hostile, selfish man facing judgment, who embodies human flaws.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+           <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-7.jpg')"></div>
+            <div class="card-body">
+              <h3>Machiko</h3>
+              <p class="muted">A troubled woman confronting her regrets and desires.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+           <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-8.jpg')"></div>
+            <div class="card-body">
+              <h3>Yousuke</h3>
+              <p class="muted">A man forced to face the consequences of his actions in life.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+
+           <article class="card">
+            <div class="card-media" style="background-image:url('assets/char-9.jpg')"></div>
+            <div class="card-body">
+              <h3>Oculus</h3>
+              <p class="muted">A mysterious observer who monitors arbiters, and records human judgments from afar.</p>
+              <a class="link" href="#players">Read more →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="episodes" class="episode-teaser">
+      <div class="container">
+        <div class="episode-grid">
+          <div class="ep-left">
+            <h2>Episodes</h2>
+            <p class="muted">Short, intense tales — each game reveals a truth.</p>
+            <a href="episodes.html" class="btn">View Episodes</a>
+          </div>
+          <div class="ep-right" style="background-image:url('assets/episodes-thumb.jpg')"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="cards-section">
+      <div class="container">
+        <h2 class="section-heading">Gallery</h2>
+        <p class="small">A quiet gallery — scenes, stills, and atmosphere.</p>
+
+        <div class="cards" style="grid-template-columns: repeat(4, 1fr); gap:14px;">
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-1.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-2.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-3.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-4.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-5.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-6.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-7.jpg'); height:160px;"></div>
+          </div>
+          <div class="card" style="padding:0; overflow:hidden;">
+            <div class="card-media" style="background-image:url('assets/gallery-8.jpg'); height:160px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="foot-brand">
+          <img src="assets/logo.png" alt="Quindecim logo" />
+          <p class="muted">A fan-made, aesthetic tribute. Not official.</p>
+        </div>
+        <nav class="foot-nav">
+          <a href="#home">About</a>
+          <a href="#players">Credits</a>
+          <a href="#gallery">Contact</a>
+        </nav>
+        <p class="copyright muted">© <span id="year"></span> Quindecim Fan Hub</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+
+  <!-- page-specific behavior: smooth anchor handling, mobile menu close, set year -->
+  <script>
+    (function(){
+      // set year if element exists
+      const y = document.getElementById('year');
+      if(y) y.textContent = new Date().getFullYear();
+
+      // close mobile menu when a nav link is clicked (ensures navigation visible on mobile)
+      document.querySelectorAll('#nav-links a').forEach(a => {
+        a.addEventListener('click', (e) => {
+          // allow external links (target _blank) to behave normally
+          const href = a.getAttribute('href') || '';
+          const isHash = href.startsWith('#');
+          const nav = document.getElementById('nav-links');
+          const toggle = document.getElementById('mobile-toggle');
+          if(nav && toggle){
+            nav.classList.remove('mobile-open');
+            toggle.classList.remove('open');
+          }
+
+          // if it's a hash link on the page, let the browser handle it (smooth via CSS) but ensure element exists
+          if(isHash){
+            const target = document.querySelector(href);
+            if(target){
+              // Prevent default jump and use scrollIntoView for consistent offset
+              e.preventDefault();
+              const topOffset = 72; // approximate header height; tweak if needed
+              const rect = target.getBoundingClientRect();
+              const absoluteY = window.scrollY + rect.top;
+              window.scrollTo({ top: absoluteY - topOffset, behavior: 'smooth' });
+            }
+          }
+        });
+      });
+
+      // also make any "Explore Characters" / in-page links that use href="#players" behave nicely
+      document.querySelectorAll('a[href^="#"]').forEach(a => {
+        // already handled above for nav, but add graceful handling for other in-page anchors
+        a.addEventListener('click', (e) => {
+          const href = a.getAttribute('href');
+          if(!href || !href.startsWith('#')) return;
+          const target = document.querySelector(href);
+          if(!target) return;
+          // if the link is the same-page anchor, prevent default and smooth-scroll with offset
+          e.preventDefault();
+          const topOffset = 72;
+          const rect = target.getBoundingClientRect();
+          const absoluteY = window.scrollY + rect.top;
+          window.scrollTo({ top: absoluteY - topOffset, behavior: 'smooth' });
+        });
+      });
+
+      // Helpful: if images/backgrounds fail to load, show simple placeholders (non-intrusive)
+      // This is a light fallback that won't modify your CSS file.
+      document.querySelectorAll('.card-media, .ep-right, .card-media').forEach(el=>{
+        const bg = window.getComputedStyle(el).backgroundImage;
+        if(!bg || bg === 'none' || bg === 'initial') {
+          // subtle placeholder
+          el.style.background = 'linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02))';
+          el.innerHTML = '<div style="padding:18px;color:var(--muted);text-align:center;">Image missing</div>';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
